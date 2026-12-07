@@ -6,6 +6,7 @@ import { loadShortLink, shareIdIn } from '@/lib/share';
 import { track } from '@/lib/analytics';
 import TopBar from './TopBar';
 import Board from './Board';
+import SiteFooter from './SiteFooter';
 import SaveImageButton from './SaveImageButton';
 import { WithToasts } from './Toast';
 import { buttonClass } from './ui/Button';
@@ -76,6 +77,7 @@ export default function Viewer() {
           </div>
         </main>
       )}
+      <SiteFooter />
     </WithToasts>
   );
 }

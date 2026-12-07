@@ -117,7 +117,7 @@ export default function ShareDialog({ onClose }: { onClose: () => void }) {
               )}
             </div>
             {typeof navigator !== 'undefined' && 'share' in navigator && (
-              <Button className="w-full" onClick={() => navigator.share({ url, title: '쿠키런 조합표' }).catch(() => {})}>
+              <Button className="w-full" onClick={() => navigator.share({ url, title: '쿠오븐 조합표' }).catch(() => {})}>
                 <ShareIcon />
                 다른 앱으로 공유
               </Button>

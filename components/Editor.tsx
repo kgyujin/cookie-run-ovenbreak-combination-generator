@@ -7,6 +7,7 @@ import { loadShortLink, shareIdIn } from '@/lib/share';
 import { track } from '@/lib/analytics';
 import Toolbar from './Toolbar';
 import Board from './Board';
+import SiteFooter from './SiteFooter';
 import ImageSelectModal from './ImageSelectModal';
 import { WithToasts } from './Toast';
 import Modal from './ui/Modal';
@@ -94,6 +95,7 @@ export default function Editor() {
     <WithToasts>
       <Toolbar />
       <Board className={settingsOpen ? 'panel-open' : undefined} />
+      <SiteFooter />
       {picker && <ImageSelectModal request={picker} onClose={closePicker} />}
       {incoming !== null && (
         <Modal
