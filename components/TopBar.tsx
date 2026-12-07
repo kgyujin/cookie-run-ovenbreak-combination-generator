@@ -12,7 +12,7 @@ export default function TopBar({ children }: { children: ReactNode }) {
             <CookieLogo />
           </span>
           {/* 좁은 화면에서는 버튼 자리를 위해 로고만 (이름은 화면 읽기 프로그램에) */}
-          <span className="truncate text-title-md text-ink max-[479px]:sr-only">쿠키런 조합표</span>
+          <span className="truncate text-title-md text-ink max-[479px]:sr-only">쿠오븐 조합표</span>
         </h1>
         {children}
       </div>
