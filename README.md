@@ -2,11 +2,13 @@
 
 <img src="app/icon.png" alt="" width="88" />
 
-# 쿠키런: 오븐브레이크 조합표 생성기
+# CROB(쿠오븐) 조합표 생성기
 
-**12개 아레나 조합표를 만들고, 이미지로 저장하거나 짧은 링크로 공유하세요.**
+**쿠키런: 오븐브레이크 12개 아레나 조합표를 만들고, 이미지로 저장하거나 짧은 링크로 공유하세요.**
 
-[사이트 열기](https://crob-generator.vercel.app) &nbsp;|&nbsp; [아이템 추가하기](#아이템-추가하기) &nbsp;|&nbsp; [데이터 관리 페이지](#데이터-관리-페이지) &nbsp;|&nbsp; [개발](#개발)
+<sub>CROB Combination Generator: an unofficial, fan-made arena team sheet tool for Cookie Run: OvenBreak.<br/>비공식 팬 프로젝트입니다. 이 콘텐츠는 데브시스터즈의 제휴, 후원 또는 승인을 받지 않은 콘텐츠입니다.</sub>
+
+[사이트 열기](https://crob-generator.vercel.app) &nbsp;|&nbsp; [저작권과 이용 범위](#저작권과-이용-범위) &nbsp;|&nbsp; [아이템 추가하기](#아이템-추가하기) &nbsp;|&nbsp; [데이터 관리 페이지](#데이터-관리-페이지) &nbsp;|&nbsp; [개발](#개발)
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-000?logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=fff)
@@ -29,6 +31,46 @@
 - **어디서나 같은 배치**: PC, 태블릿, 휴대폰 가로와 세로 모두 같은 비율로 확대, 축소
 - **업데이트 소식**: 새 아이템이 올라가면 자동으로 소식이 만들어지고, 다시 방문한 사용자에게 한 번 보여줌
 - **접근성**: 모든 칸을 키보드로 조작, 스크린리더 지원, 명도 대비 WCAG AA
+
+## 저작권과 이용 범위
+
+> 이 콘텐츠는 데브시스터즈의 제휴, 후원 또는 승인을 받지 않은 콘텐츠입니다.<br/>
+> This content is not affiliated, sponsored or approved by Devsisters.
+
+CROB(쿠오븐) 조합표 생성기는 쿠키런: 오븐브레이크 팬이 비상업 목적으로 만든 비공식 도구입니다. 쿠키, 펫, 보물 같은 게임 이미지와 "쿠키런" 명칭의 권리는 데브시스터즈에 있습니다. 문제가 되는 자료가 있으면 [이슈](https://github.com/kgyujin/cookie-run-ovenbreak-combination-generator/issues)로 알려 주세요. 바로 내리겠습니다.
+
+### 따르는 규정
+
+데브시스터즈 [유저 콘텐츠 규정](https://policy.devsisters.com/ko/content-policy/)([영문](https://policy.devsisters.com/en/content-policy/))은 게임, 아트워크, 캐릭터, 로고 같은 데브시스터즈 IP를 팬아트, 위키, 디지털 이미지 같은 유저 콘텐츠에 쓸 수 있게 하고, 아래 조건을 붙입니다. 이 프로젝트는 조건마다 다음처럼 지킵니다. (규정 확인일: 2026-12-07)
+
+| 규정 조건 | 이 프로젝트에서 지키는 방법 |
+|---|---|
+| 상업적 사용 금지 (판매, 과금 금지) | 광고, 유료 기능, 후원 링크를 두지 않습니다. 방문 통계(Vercel Analytics)는 이용 현황 확인용이며 수익과 관계없습니다. |
+| 정해진 면책 문구 표기 | 위 문구를 사이트 하단(`components/SiteFooter.tsx`)과 이 README에 규정 원문 그대로 둡니다. 문구를 고쳐 쓰지 마세요. |
+| 모욕적, 불법적, 불쾌한 사용 금지 | 게임 이미지는 아이템 아이콘으로만 쓰고, 원래 모습을 해치는 방식으로 바꾸지 않습니다. |
+| 데브시스터즈의 게시 거부, 삭제 권한 | 요청을 받으면 해당 자료나 사이트를 바로 내립니다. |
+| 제3자 권리 침해 금지 | 글꼴, AI 모델 같은 다른 자료는 각 라이선스를 따릅니다([그 밖의 자료](#그-밖의-자료)). |
+
+규정은 바뀔 수 있습니다. 기능을 크게 바꾸거나 다른 곳에 소개하기 전에 원문을 다시 확인하세요.
+
+### 이름
+
+- 영문은 **CROB**, 한글은 **쿠오븐**입니다. 함께 쓸 때는 "CROB(쿠오븐) 조합표 생성기"로 씁니다.
+- "쿠키런"은 서비스 이름으로 쓰지 않고, 어떤 게임용 도구인지 설명할 때만 씁니다.
+- 데브시스터즈 로고와 게임 로고는 쓰지 않습니다. 사이트 아이콘은 직접 그린 쿠키 그림입니다.
+
+### 게임 이미지를 올릴 때
+
+- 게임에 출시되어 누구나 볼 수 있는 아이템 이미지만 올립니다. 출시 전 아이템처럼 공개되지 않은 자료는 올리지 않습니다.
+- 데브시스터즈가 내려 달라고 한 이미지는 다시 올리지 않습니다.
+
+### 그 밖의 자료
+
+| 자료 | 조건 |
+|---|---|
+| Pretendard 글꼴 | SIL Open Font License 1.1 |
+| 쿠키런체 (꾸미기 설정의 "쿠키런" 글꼴) | 데브시스터즈가 무료로 배포합니다. [공식 사이트](https://www.cookierunfont.com)는 게임산업군의 상업적, 비상업적 사용을 금지합니다. 비상업 팬 도구가 여기에 해당하는지는 아직 LICENSE 문서로 확인하지 못했습니다. 해당한다고 확인되면 글꼴 선택지에서 뺍니다. |
+| waifu2x, Real-ESRGAN, isnet-anime 모델 | 각각 MIT, BSD-3-Clause, Apache-2.0. 원문은 `public/models/LICENSE-*.txt` |
 
 ## 아이템 추가하기
 
@@ -224,6 +266,7 @@ components/
   Editor.tsx               화면 전체 (데이터와 공유 링크 불러오기)
   Toolbar.tsx              도구 막대 (업데이트, 실행 취소, 보관함, 설정, 이미지 저장, 링크 공유)
   Viewer.tsx               보기 전용 화면
+  SiteFooter.tsx           비공식 팬 콘텐츠 고지 (화면 맨 아래, 이미지 저장에는 들어가지 않음)
   LibraryDialog.tsx, SavedList.tsx   조합표 보관함, 테마 목록
   Header.tsx, ComboBlock.tsx, Slot.tsx   조합표
   ImageSelectModal.tsx     아이템 선택 창
