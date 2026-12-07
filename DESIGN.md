@@ -1,7 +1,7 @@
 ---
 version: alpha
-name: CROB Combination Generator
-description: CROB(쿠오븐) 조합표 생성기의 편집 화면(도구 막대·창·빈 칸) 디자인 기준. 조합표 자체의 배치와 저장 이미지는 이 문서의 대상이 아니다.
+name: CROB Combo Generator
+description: 쿠오븐 조합표 생성기(CROB Combo Generator)의 편집 화면(도구 막대·창·빈 칸) 디자인 기준. 조합표 자체의 배치와 저장 이미지는 이 문서의 대상이 아니다.
 colors:
   primary: "#FFD59E"
   primary-hover: "#FFC46B"

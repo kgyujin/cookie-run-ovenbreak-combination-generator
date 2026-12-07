@@ -9,7 +9,7 @@ export default function SiteFooter() {
   return (
     <footer className="px-3 pb-6 sm:px-8 sm:pb-8">
       <div className="mx-auto max-w-[1680px] space-y-1 rounded-xl bg-surface-cream/85 px-4 py-3 text-center text-caption text-ink-muted shadow-e2 backdrop-blur-md">
-        <p>CROB(쿠오븐) 조합표 생성기는 쿠키런: 오븐브레이크 팬이 비상업 목적으로 만든 도구예요.</p>
+        <p>쿠오븐 조합표 생성기는 쿠키런: 오븐브레이크 팬이 비상업 목적으로 만든 도구예요.</p>
         <p>
           이 콘텐츠는 데브시스터즈의 제휴, 후원 또는 승인을 받지 않은 콘텐츠입니다.{' '}
           <span lang="en">This content is not affiliated, sponsored or approved by Devsisters.</span>
@@ -21,6 +21,8 @@ export default function SiteFooter() {
           </a>{' '}
           바로 내릴게요.
         </p>
+        {/* 쿠키런 글꼴 라이선스가 웹 페이지 등에 넣어 쓸 때 출처 표기를 요구한다 (README의 그 밖의 자료) */}
+        <p>꾸미기의 쿠키런 글꼴은 데브시스터즈에서 제작한 ‘쿠키런 글꼴’이에요.</p>
       </div>
     </footer>
   );

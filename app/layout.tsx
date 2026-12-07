@@ -3,7 +3,7 @@ import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import './globals.css';
 
 // 게임 이름은 서비스 이름으로 쓰지 않고 대상 게임을 설명할 때만 쓴다 (비공식 팬 도구, README의 저작권과 이용 범위)
-const title = 'CROB(쿠오븐) 조합표 생성기';
+const title = '쿠오븐 조합표 생성기';
 const description = '쿠키런: 오븐브레이크 아레나 조합표를 만들어 이미지나 링크로 공유하는 비공식 팬 도구';
 
 export const metadata: Metadata = {
